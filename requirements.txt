@@ -1,0 +1,6 @@
+transcribe-cpp==0.5.2
+numpy>=2.1
+sounddevice>=0.5
+PySide6-Essentials>=6.7
+keyboard>=0.13.5
+pytest>=8.0

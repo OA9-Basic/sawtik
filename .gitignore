@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Models and binaries are downloaded on demand (see README)
+models/
+tools/
+/voices/
+
+# Runtime state: settings, history, logs, benchmarks, downloaded audio
+data/
+
+# Local env / editor
+.env
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
